@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "fluid": true,
+  "functions": {
+    "app/api/ws/route.js": {
+      "maxDuration": 60,
+      "regions": [
+        "hnd1"
+      ]
+    }
+  },
+  "regions": [
+    "hnd1"
+  ]
+}
